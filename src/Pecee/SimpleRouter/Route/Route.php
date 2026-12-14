@@ -120,7 +120,7 @@ abstract class Route implements IRoute
         return $router->getClassLoader()->loadClassMethod($class, $method, $parameters);
     }
 
-    protected function parseParameters(string $route, string $url, string $parameterRegex = null): ?array
+    protected function parseParameters(string $route, string $url, ?string $parameterRegex = null): ?array
     {
         $regex = (!str_contains($route, $this->paramModifiers[0])) ? null :
             sprintf
