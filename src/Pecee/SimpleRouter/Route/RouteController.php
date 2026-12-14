@@ -53,7 +53,7 @@ class RouteController extends LoadableRoute implements IControllerRoute
      * @param string|null $name
      * @return string
      */
-    public function findUrl(?string $method = null, array|string $parameters = null, ?string $name = null): string
+    public function findUrl(?string $method = null, array|string|null $parameters = null, ?string $name = null): string
     {
         if (str_contains($name, '.')) {
             $found = array_search(substr($name, strrpos($name, '.') + 1), $this->names, true);

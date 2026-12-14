@@ -23,7 +23,7 @@ class ClassNotFoundHttpException extends NotFoundHttpException
      * @param int $code
      * @param Throwable|null $previous
      */
-    public function __construct(string $class, ?string $method = null, string $message = "", int $code = 0, Throwable $previous = null)
+    public function __construct(string $class, ?string $method = null, string $message = "", int $code = 0, ?Throwable $previous = null)
     {
         parent::__construct($message, $code, $previous);
 
